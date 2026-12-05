@@ -1,13 +1,18 @@
+import Intro from "./components/Intro";
+import Portrait from "./components/Portrait";
+
 export default function Home() {
   return (
     <>
+      <Intro />
       <nav className="nav">
         <span className="wordmark">TEHREEM GUL</span>
         <a className="btn" href="#contact">Let&rsquo;s talk</a>
       </nav>
       <main>
         <section className="hero" id="home">
-          <div>
+          <Portrait />
+          <div className="hero__copy">
             <h1>TEHREEM<br />GUL</h1>
             <p>Beyond definitions. Beyond expectations. Beyond ordinary.</p>
             <a className="btn" href="#contact">Start a project</a>
